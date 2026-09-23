@@ -1,0 +1,6 @@
+@KavyaProtfolio.Server_HostAddress = http://localhost:5002
+
+GET {{KavyaProtfolio.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

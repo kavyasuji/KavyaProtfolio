@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="kavyaprotfolio.client/kavyaprotfolio.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="KavyaProtfolio.Server/KavyaProtfolio.Server.csproj" />
+</Solution>
